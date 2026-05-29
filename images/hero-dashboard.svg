@@ -1,0 +1,51 @@
+<svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#hero-gradient)"/>
+
+  <!-- Dashboard mockup -->
+  <rect x="50" y="80" width="700" height="440" rx="12" fill="white" fill-opacity="0.95"/>
+  <rect x="50" y="80" width="700" height="60" rx="12" fill="url(#header-gradient)"/>
+
+  <!-- Header elements -->
+  <circle cx="80" cy="110" r="8" fill="white" fill-opacity="0.8"/>
+  <rect x="100" y="102" width="120" height="16" rx="4" fill="white" fill-opacity="0.6"/>
+  <rect x="650" y="102" width="80" height="16" rx="8" fill="white" fill-opacity="0.8"/>
+
+  <!-- Sidebar -->
+  <rect x="70" y="160" width="180" height="340" rx="8" fill="#f3f4f6"/>
+  <rect x="90" y="180" width="140" height="32" rx="6" fill="#6366f1" fill-opacity="0.2"/>
+  <rect x="90" y="224" width="140" height="32" rx="6" fill="#e5e7eb"/>
+  <rect x="90" y="268" width="140" height="32" rx="6" fill="#e5e7eb"/>
+  <rect x="90" y="312" width="140" height="32" rx="6" fill="#e5e7eb"/>
+
+  <!-- Main content area -->
+  <!-- Stats cards -->
+  <rect x="280" y="180" width="140" height="100" rx="8" fill="#f9fafb" stroke="#e5e7eb" stroke-width="2"/>
+  <rect x="300" y="200" width="40" height="40" rx="20" fill="#6366f1" fill-opacity="0.2"/>
+  <rect x="300" y="250" width="100" height="12" rx="4" fill="#d1d5db"/>
+
+  <rect x="440" y="180" width="140" height="100" rx="8" fill="#f9fafb" stroke="#e5e7eb" stroke-width="2"/>
+  <rect x="460" y="200" width="40" height="40" rx="20" fill="#8b5cf6" fill-opacity="0.2"/>
+  <rect x="460" y="250" width="100" height="12" rx="4" fill="#d1d5db"/>
+
+  <rect x="600" y="180" width="140" height="100" rx="8" fill="#f9fafb" stroke="#e5e7eb" stroke-width="2"/>
+  <rect x="620" y="200" width="40" height="40" rx="20" fill="#ec4899" fill-opacity="0.2"/>
+  <rect x="620" y="250" width="100" height="12" rx="4" fill="#d1d5db"/>
+
+  <!-- Chart area -->
+  <rect x="280" y="300" width="460" height="200" rx="8" fill="#f9fafb" stroke="#e5e7eb" stroke-width="2"/>
+  <path d="M 300 450 L 340 420 L 380 440 L 420 400 L 460 410 L 500 380 L 540 390 L 580 360 L 620 370 L 660 340 L 700 350" stroke="#6366f1" stroke-width="3" fill="none"/>
+  <path d="M 300 470 L 340 460 L 380 450 L 420 440 L 460 455 L 500 445 L 540 435 L 580 425 L 620 430 L 660 420 L 700 415" stroke="#8b5cf6" stroke-width="3" fill="none" stroke-dasharray="5,5"/>
+
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="hero-gradient" x1="0" y1="0" x2="800" y2="600">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="header-gradient" x1="50" y1="80" x2="750" y2="140">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+</svg>

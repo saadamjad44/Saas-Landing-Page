@@ -52,15 +52,7 @@
 
             <div class="hero__image">
                 <div class="hero__image-placeholder">
-                    <svg viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="800" height="600" fill="url(#hero-gradient)"/>
-                        <defs>
-                            <linearGradient id="hero-gradient" x1="0" y1="0" x2="800" y2="600">
-                                <stop offset="0%" stop-color="#6366f1" stop-opacity="0.2"/>
-                                <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.2"/>
-                            </linearGradient>
-                        </defs>
-                    </svg>
+                    <img src="images/hero-dashboard.svg" alt="SaaS Dashboard Interface" loading="eager">
                 </div>
             </div>
         </div>
@@ -357,6 +349,46 @@
                         <p>We provide comprehensive documentation, video tutorials, and webinars for all users. Professional and Enterprise customers also get personalized onboarding sessions and ongoing training for their teams.</p>
                     </div>
                 </article>
+
+                <article class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>What payment methods do you accept?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and bank transfers for Enterprise plans. All payments are processed securely through industry-leading payment providers.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>Can I migrate my existing data?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Yes! We offer free data migration assistance for all new customers. Our team will help you import your existing data from spreadsheets, databases, or other platforms. Enterprise customers get dedicated migration support.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>Is there a mobile app available?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>Yes! We have native mobile apps for both iOS and Android with full offline support. All features available on desktop are also accessible on mobile, ensuring you can work from anywhere.</p>
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-item__question" aria-expanded="false">
+                        <span>How often do you release updates?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__answer">
+                        <p>We release new features and improvements every two weeks. Security patches and bug fixes are deployed as needed. All updates are automatic and require no downtime or action from your team.</p>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
@@ -583,7 +615,6 @@
     </footer>
 
     <!-- JavaScript -->
-    <script src="js/utils.js"></script>
-    <script src="js/main.js"></script>
+    <script type="module" src="js/main.js"></script>
 </body>
 </html>

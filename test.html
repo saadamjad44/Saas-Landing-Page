@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feature Test</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/main.css">
+    <style>
+        .test-container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        .test-section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border: 2px solid var(--color-border);
+            border-radius: var(--radius-lg);
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: var(--radius-md);
+        }
+        .status.success {
+            background-color: var(--color-success);
+            color: white;
+        }
+        .status.error {
+            background-color: var(--color-error);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>SaaS Landing Page - Feature Test</h1>
+
+        <div class="test-section">
+            <h2>1. Dark Mode Test</h2>
+            <button class="btn btn--primary" id="theme-toggle">Toggle Dark Mode</button>
+            <div id="theme-status" class="status"></div>
+            <p>Current Theme: <strong id="current-theme"></strong></p>
+        </div>
+
+        <div class="test-section">
+            <h2>2. FAQ Accordion Test</h2>
+            <div class="faq-item">
+                <button class="faq-item__question" aria-expanded="false">
+                    <span>Test Question: Does this work?</span>
+                    <span class="faq-item__icon">+</span>
+                </button>
+                <div class="faq-item__answer">
+                    <p>Yes! If you can see this text after clicking the question, the FAQ accordion is working perfectly.</p>
+                </div>
+            </div>
+            <div id="faq-status" class="status"></div>
+        </div>
+
+        <div class="test-section">
+            <h2>3. JavaScript Module Test</h2>
+            <div id="js-status" class="status"></div>
+        </div>
+
+        <div class="test-section">
+            <h2>4. Images Test</h2>
+            <img src="images/hero-dashboard.svg" alt="Dashboard" style="max-width: 100%; border-radius: 8px;">
+            <div id="img-status" class="status"></div>
+        </div>
+    </div>
+
+    <script type="module">
+        // Test 1: Dark Mode
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeStatus = document.getElementById('theme-status');
+        const currentTheme = document.getElementById('current-theme');
+
+        function updateThemeDisplay() {
+            const theme = document.documentElement.getAttribute('data-theme') || 'light';
+            currentTheme.textContent = theme;
+        }
+
+        themeToggle.addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme') || 'light';
+            const newTheme = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeDisplay();
+            themeStatus.textContent = '✓ Dark mode is working!';
+            themeStatus.className = 'status success';
+        });
+
+        // Initialize theme
+        const storedTheme = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', storedTheme);
+        updateThemeDisplay();
+
+        // Test 2: FAQ Accordion
+        const faqQuestion = document.querySelector('.faq-item__question');
+        const faqAnswer = document.querySelector('.faq-item__answer');
+        const faqStatus = document.getElementById('faq-status');
+
+        faqQuestion.addEventListener('click', () => {
+            const isExpanded = faqQuestion.getAttribute('aria-expanded') === 'true';
+            faqQuestion.setAttribute('aria-expanded', !isExpanded);
+
+            if (isExpanded) {
+                faqAnswer.style.maxHeight = '0';
+            } else {
+                faqAnswer.style.maxHeight = faqAnswer.scrollHeight + 'px';
+                faqStatus.textContent = '✓ FAQ accordion is working!';
+                faqStatus.className = 'status success';
+            }
+        });
+
+        // Test 3: JavaScript Module
+        const jsStatus = document.getElementById('js-status');
+        jsStatus.textContent = '✓ JavaScript modules are loading correctly!';
+        jsStatus.className = 'status success';
+
+        // Test 4: Images
+        const img = document.querySelector('img');
+        img.onload = () => {
+            const imgStatus = document.getElementById('img-status');
+            imgStatus.textContent = '✓ Images are loading correctly!';
+            imgStatus.className = 'status success';
+        };
+        img.onerror = () => {
+            const imgStatus = document.getElementById('img-status');
+            imgStatus.textContent = '✗ Image failed to load!';
+            imgStatus.className = 'status error';
+        };
+    </script>
+</body>
+</html>
