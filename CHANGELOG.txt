@@ -1,0 +1,25 @@
+CHANGELOG
+=========
+
+Version 1.0.0 - May 2026
+------------------------
+- Initial Release
+- Hero Section with SVG mockup
+- Dark/Light Mode Toggle
+- Fully Responsive Design
+- Pricing Table (3 plans)
+- FAQ Accordion (13 questions)
+- Testimonials Slider
+- Contact Form with validation
+- Newsletter Signup
+- Footer with social links
+- 6 Feature cards with icons
+- How It Works section (3 steps)
+- Mobile-friendly navigation
+- Smooth scroll animations
+- Form validation
+- Accessibility compliant
+- SEO optimized
+- Cross-browser compatible
+- Performance optimized
+- MIT License for personal and free use
